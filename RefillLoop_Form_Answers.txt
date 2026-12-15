@@ -1,0 +1,33 @@
+RefillLoop | Google Form answer sheet
+
+A. Select an Environmental Problem
+Single-Use Plastic Usage
+
+B. Why Does This Problem Matter?
+Single-use water bottles consume materials and become waste after short periods of use. Discarded bottles may enter mixed waste or the environment. Encouraging repeated use of durable refillable bottles and making suitable refill points easier to find can reduce demand for disposable bottles. The actual benefit depends on whether a refill replaces a purchase, not merely on refill frequency.
+
+C. Proposed Digital Solution
+RefillLoop is a browser-based application that records manual bottle refill events, asks whether each event replaced a disposable bottle purchase, lists campus-approved drinking-water refill points, and displays weekly totals. ClearLoop owners can manually compare the mechanical refill ring with their app log. Maintenance reminders support cleaning and gasket replacement. The application works without sensors, accounts or automatic tracking.
+
+D. Technology Used (select only these)
+Web Application; Data Analytics. Web Application provides the browser interface and local records. Data Analytics calculates descriptive summaries from the recorded events. No AI, ML, IoT, sensors, GIS, cloud or other technology is required for this proposed version.
+
+E. Input Data Required
+Refill ID, date/time, refill volume (mL), station ID or other source, purchase substitution (yes/no/unknown), disposable bottle size and measured empty mass (optional), last cleaning date and gasket status. Sources: manual student entries, campus facilities staff or approved station signage, and empty packaging measurements. A small local directory should be verified before use; unverified demo rows must be labelled.
+
+F. How Does the System Work?
+Input: Refill ID, date/time, refill volume (mL), station ID or other source, purchase substitution (yes/no/unknown), disposable bottle size and measured empty mass (optional), last cleaning date and gasket status.
+Processing: Validate positive refill volume and unique event ID; count each event once. Sum refill volumes separately from purchase substitutions. Count one avoided bottle only for a unique event explicitly reported as replacing one purchase. Exclude no/unknown responses from that estimate. Estimate avoided packaging mass only when an applicable measured bottle mass is available; show missing mass separately. Filter stations by campus area and verified status.
+Output: Refill count, refill litres, self-reported bottles avoided, estimated packaging mass where available, station list and due maintenance reminders.
+
+G. Expected Environmental Benefits
+- Potentially reduce single-use bottle purchases by encouraging refills; measure self-reported purchase substitutions.
+- Reduce disposable packaging entering mixed waste; estimate avoided bottle mass from measured empty packaging.
+- Encourage repeated use of a durable container; track refill frequency over time.
+- Improve awareness of campus refill options; track confirmed station use.
+- Promote cleaning and component replacement instead of premature disposal; record completed maintenance actions.
+
+H. Developed System / Prototype / Architecture Link
+Upload the completed RefillLoop architecture and workflow PNGs (or the revised DOCX) to a shareable Google Drive location. Paste the actual viewable URL here after checking permissions. Alternatively use the real GitHub/demo URL after implementation. A local HTML prototype is included as index.html. No public URL exists yet; upload the architecture or publish the prototype and paste the real accessible link. Do not paste this instruction as the link.
+
+Project status: architecture/flowchart completed; local proof of concept implemented; JavaScript syntax and rule checks passed. Browser functional validation and public hosting remain pending. The full design includes future features beyond the proof of concept.
